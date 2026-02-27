@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPA Hacked Links</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            transition: 0.3s ease;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            color: white;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            padding: 40px 20px;
+            border-radius: 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        h2 {
+            margin-bottom: 5px;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+        p {
+            font-size: 14px;
+            color: #aaa;
+            margin-bottom: 30px;
+        }
+        .link-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 15px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        /* ڕەنگی سۆشیاڵ میدیاکان */
+        .telegram {
+            background: #0088cc;
+            box-shadow: 0 4px 15px rgba(0, 136, 204, 0.3);
+        }
+        .tiktok {
+            background: #000000;
+            border: 1px solid #fe2c55;
+            box-shadow: 0 4px 15px rgba(254, 44, 85, 0.2);
+        }
+        .snapchat {
+            background: #fffc00;
+            color: #000;
+            box-shadow: 0 4px 15px rgba(255, 252, 0, 0.2);
+        }
+        /* ئەنیمەیشن بۆ سەر دوگمەکان */
+        .link-button:hover {
+            transform: translateY(-3px);
+            filter: brightness(1.1);
+        }
+        .footer {
+            margin-top: 25px;
+            font-size: 12px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>IPA HACKED</h2>
+        <p>بەخێربێن بۆ لینکە فەرمییەکانم</p>
+        
+        <a href="https://t.me/ipa_hackedd" target="_blank" class="link-button telegram">
+            Telegram
+        </a>
+
+        <a href="https://www.tiktok.com/@k9_vortex" target="_blank" class="link-button tiktok">
+            TikTok
+        </a>
+
+        <a href="https://www.snapchat.com/add/xo011mn" target="_blank" class="link-button snapchat">
+            Snapchat
+        </a>
+
+        <div class="footer">
+            دروستکراوە لەلایەن IPA HACKED © 2026
+        </div>
+    </div>
+
+</body>
+</html>
